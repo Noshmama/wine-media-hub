@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-22T04:20:48.760Z",
-  "totalPodcasts": 193,
+  "lastUpdated": "2026-11-29T04:51:54.356Z",
+  "totalPodcasts": 195,
   "podcasts": [
     {
       "name": "365WineTrade Techology Talks",
@@ -83,34 +83,34 @@
       ],
       "episodes": [
         {
-          "title": "AEE: Eating in an American Restaurant? How Long Can You Stay?",
-          "pubDate": "Sat, 21 Nov 2026 06:00:00 -0000",
-          "duration": "1277",
-          "audioUrl": "https://traffic.megaphone.fm/ALLE7283071966.mp3"
+          "title": "AEE: Making Friends in English Part 1: How to Talk to Strangers",
+          "pubDate": "Sat, 28 Nov 2026 06:00:00 -0000",
+          "duration": "963",
+          "audioUrl": "https://traffic.megaphone.fm/ALLE9370967475.mp3"
         },
         {
-          "title": "AEE 2725: Kiss Your Sarcasm Struggles Goodbye!",
-          "pubDate": "Thu, 19 Nov 2026 06:00:00 -0000",
-          "duration": "1290",
-          "audioUrl": "https://traffic.megaphone.fm/ALLE5072602419.mp3"
+          "title": "AEE 2729: Are You Still Wondering How to Use Yet and Already?",
+          "pubDate": "Thu, 26 Nov 2026 06:00:00 -0000",
+          "duration": "1244",
+          "audioUrl": "https://traffic.megaphone.fm/ALLE5904493687.mp3"
         },
         {
-          "title": "AEE 2724: Don’t Crash Out Over English Slang ",
-          "pubDate": "Wed, 18 Nov 2026 06:00:00 -0000",
-          "duration": "1057",
-          "audioUrl": "https://traffic.megaphone.fm/ALLE2378645383.mp3"
+          "title": "AEE 2728: Speak English Naturally Out of Habit",
+          "pubDate": "Wed, 25 Nov 2026 06:00:00 -0000",
+          "duration": "986",
+          "audioUrl": "https://traffic.megaphone.fm/ALLE6456788864.mp3"
         },
         {
-          "title": "AEE 2723: Puzzling Prepositions Part 1: On or With?",
-          "pubDate": "Tue, 17 Nov 2026 06:00:00 -0000",
-          "duration": "965",
-          "audioUrl": "https://traffic.megaphone.fm/ALLE1573000811.mp3"
+          "title": "AEE 2727: You Too! How to Instantly Connect When Someone Says Goodbye",
+          "pubDate": "Tue, 24 Nov 2026 18:00:00 -0000",
+          "duration": "1044",
+          "audioUrl": "https://traffic.megaphone.fm/ALLE4622448901.mp3"
         },
         {
-          "title": "AEE 2722: We Wager You’ll Love This Episode!",
-          "pubDate": "Mon, 16 Nov 2026 06:00:00 -0000",
-          "duration": "947",
-          "audioUrl": "https://traffic.megaphone.fm/ALLE1111210925.mp3"
+          "title": "AEE: Why Do I Feel Left Out of English Conversations?",
+          "pubDate": "Tue, 24 Nov 2026 06:00:00 -0000",
+          "duration": "1178",
+          "audioUrl": "https://traffic.megaphone.fm/ALLE9255205101.mp3"
         }
       ]
     },
@@ -419,6 +419,12 @@
       ],
       "episodes": [
         {
+          "title": "246 - I Don’t Have a Go to Thanksgiving Day Move.",
+          "pubDate": "Mon, 23 Nov 2026 07:30:00 -0000",
+          "duration": "1697",
+          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/prfx.byspotify.com/e/mgln.ai/e/1319/clrtpod.com/m/traffic.megaphone.fm/AFM6093499508.mp3"
+        },
+        {
           "title": "245 - Big Bowl of Pistachios.",
           "pubDate": "Mon, 16 Nov 2026 09:55:00 -0000",
           "duration": "1579",
@@ -441,12 +447,6 @@
           "pubDate": "Mon, 26 Oct 2026 08:45:00 -0000",
           "duration": "1629",
           "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/prfx.byspotify.com/e/mgln.ai/e/1319/clrtpod.com/m/traffic.megaphone.fm/AFM2595274978.mp3"
-        },
-        {
-          "title": "241 - Using the Trunk More.",
-          "pubDate": "Mon, 19 Oct 2026 09:05:00 -0000",
-          "duration": "1607",
-          "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/prfx.byspotify.com/e/mgln.ai/e/1319/clrtpod.com/m/traffic.megaphone.fm/AFM9470054967.mp3"
         }
       ]
     },
@@ -459,47 +459,6 @@
         "Wine Education"
       ],
       "episodes": []
-    },
-    {
-      "name": "Der er et Øldigt Land - historien bag om danske øl",
-      "author": "Anders Seistrup fra Beercause",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/1f/f8/44/1ff844e8-7ce4-d01b-df3e-7ac3f0b19b4f/mza_12459461512658607381.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Business & Trade"
-      ],
-      "episodes": [
-        {
-          "title": "Gurre Bryghus & Helsingør Bryghus",
-          "pubDate": "Sun, 01 Nov 2026 07:03:00 GMT",
-          "duration": "01:28:30",
-          "audioUrl": "https://anchor.fm/s/86323044/podcast/play/128133033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-26%2F435052989-44100-2-368705f07831.m4a"
-        },
-        {
-          "title": "Bøgedal Brew",
-          "pubDate": "Wed, 01 Jul 2026 03:55:14 GMT",
-          "duration": "02:14:09",
-          "audioUrl": "https://anchor.fm/s/86323044/podcast/play/121703761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-30%2F427116905-44100-2-0ce33c76f42a5.m4a"
-        },
-        {
-          "title": "Special: Carsten Berthelsen",
-          "pubDate": "Mon, 01 Jun 2026 03:40:00 GMT",
-          "duration": "01:17:55",
-          "audioUrl": "https://anchor.fm/s/86323044/podcast/play/120806531/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-2%2F425338548-44100-2-8b7fe69b9e49f.m4a"
-        },
-        {
-          "title": "Bicycle Brewing & Cider",
-          "pubDate": "Fri, 27 Feb 2026 06:07:37 GMT",
-          "duration": "01:08:16",
-          "audioUrl": "https://anchor.fm/s/86323044/podcast/play/116042525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2F418820479-44100-2-a7ee09ec18454.m4a"
-        },
-        {
-          "title": "Christiania Bryghus",
-          "pubDate": "Wed, 31 Dec 2025 23:05:00 GMT",
-          "duration": "01:33:27",
-          "audioUrl": "https://anchor.fm/s/86323044/podcast/play/113165196/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-27%2F415065494-44100-2-1835ff7d9d453.m4a"
-        }
-      ]
     },
     {
       "name": "Diner drive fine wine chillen time.",
@@ -697,6 +656,12 @@
       ],
       "episodes": [
         {
+          "title": "Ep 284 - Women in Wine, Chilled Reds & Unusual Grape Varieties with Carole Bryon of Lady of the Grapes",
+          "pubDate": "Mon, 23 Nov 2026 17:00:00 +0000",
+          "duration": "2949",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/w3yz54d3cd7v37cz/ESWR_Episode_284.mp3"
+        },
+        {
           "title": "Ep 283 - Chianti Classico Explained: From Annata to Gran Selezione with Richard Ballantyne MW",
           "pubDate": "Mon, 16 Nov 2026 17:00:00 +0000",
           "duration": "3799",
@@ -719,12 +684,6 @@
           "pubDate": "Mon, 26 Oct 2026 17:00:00 +0000",
           "duration": "4237",
           "audioUrl": "https://mcdn.podbean.com/mf/web/anm4n6mgqcktn66v/ESWR_Episode_280.mp3"
-        },
-        {
-          "title": "Ep 279 – Biodynamic Wine Explained: Olivier Humbrecht MW of Zind-Humbrecht",
-          "pubDate": "Mon, 19 Oct 2026 17:00:00 +0100",
-          "duration": "3815",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/f82snak3uxjq5gcn/ESWR_Episode_279.mp3"
         }
       ]
     },
@@ -1146,6 +1105,12 @@
       ],
       "episodes": [
         {
+          "title": "Thanksgiving Leftover Pairings",
+          "pubDate": "Sat, 28 Nov 2026 14:29:21 +0000",
+          "duration": "925",
+          "audioUrl": "https://serve.castfire.com/audio/9100369/9100369_2026-11-28-145009.128.mp3?rssID=3688"
+        },
+        {
           "title": "Pairing some Beaujolais Nouveau with your Turkey Day!",
           "pubDate": "Sat, 21 Nov 2026 14:10:12 +0000",
           "duration": "836",
@@ -1168,12 +1133,6 @@
           "pubDate": "Sat, 31 Oct 2026 13:05:22 +0000",
           "duration": "1197",
           "audioUrl": "https://serve.castfire.com/audio/8917094/8917094_2026-10-31-131434.128.mp3?rssID=3688"
-        },
-        {
-          "title": "Monday - Thursday Wines",
-          "pubDate": "Sat, 24 Oct 2026 13:55:52 +0000",
-          "duration": "515",
-          "audioUrl": "https://serve.castfire.com/audio/8871371/8871371_2026-10-24-132611.128.mp3?rssID=3688"
         }
       ]
     },
@@ -1215,6 +1174,47 @@
           "pubDate": "Wed, 02 Sep 2026 13:55:59 GMT",
           "duration": "00:54:53",
           "audioUrl": "https://api.riverside.com/hosting-analytics/media/84adfbe596d34333a408fba072cc915f924abe0295c20935ec4f58600fb25e6a/eyJlcGlzb2RlSWQiOiJkY2EyOTdmMi02MzgwLTQ3YTgtOTExZS05NmE1MGMzODgyNTEiLCJwb2RjYXN0SWQiOiIzYTllZmEwZS1jY2NjLTRkYTYtOGEwOC1mZDQ5YTFmMzA2YzkiLCJhY2NvdW50SWQiOiI2ODY2ZTk3OTkxZjliZDNjM2FlYmJiNTIiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE5ODFmOWMyZTQ4ZTZmZWQzM2ExYWY5L3RvbXMtc3R1ZGlvLWZ0bzhrLWNvbXBvc2VyLTIwMjYtOS0yX18xNS03LTQwLm1wMyJ9.mp3"
+        }
+      ]
+    },
+    {
+      "name": "Homebrewing DIY",
+      "author": "Homebrewing DIY | Age Of Radio",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/a0/37/05a037f5-54fc-f464-32b2-d45e328fc320/mza_4603108719682014257.jpeg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Business & Trade"
+      ],
+      "episodes": [
+        {
+          "title": "Homebrewer Lab With Trong Nguyen",
+          "pubDate": "Fri, 06 May 2022 13:22:00 -0000",
+          "duration": "2480",
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/chtbl.com/track/74D132/traffic.megaphone.fm/AOR3394416714.mp3?updated=1651843678"
+        },
+        {
+          "title": "Beer History and Open Source Projects with Peter Symons",
+          "pubDate": "Thu, 28 Apr 2022 12:53:55 -0000",
+          "duration": "3495",
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/chtbl.com/track/74D132/traffic.megaphone.fm/AOR5759951480.mp3?updated=1651150767"
+        },
+        {
+          "title": "The Pilsner Parade",
+          "pubDate": "Thu, 14 Apr 2022 13:29:59 -0000",
+          "duration": "3513",
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/chtbl.com/track/74D132/traffic.megaphone.fm/AOR2091316230.mp3?updated=1649943270"
+        },
+        {
+          "title": "Fermentation Kitchen with Gabe Toth",
+          "pubDate": "Tue, 21 Sep 2021 06:00:00 -0000",
+          "duration": "2462",
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/chtbl.com/track/74D132/traffic.megaphone.fm/AOR6925540230.mp3?updated=1632196377"
+        },
+        {
+          "title": "Keg Cop",
+          "pubDate": "Mon, 13 Sep 2021 06:00:00 -0000",
+          "duration": "2981",
+          "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/chtbl.com/track/74D132/traffic.megaphone.fm/AOR2243779186.mp3?updated=1631478054"
         }
       ]
     },
@@ -1331,6 +1331,47 @@
       "episodes": []
     },
     {
+      "name": "ISO The Good Life Show - Food, Wine, Travel & Lifestyle",
+      "author": "Mike the Wine Guy",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/2a/7e/92/2a7e9226-8302-3625-b536-7d8702611e73/mza_16421158130981014824.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Grape Varieties"
+      ],
+      "episodes": [
+        {
+          "title": "Brutocao, Hoss Milone",
+          "pubDate": "Thu, 07 Apr 2022 00:15:38 +0000",
+          "duration": "38:19",
+          "audioUrl": "https://traffic.libsyn.com/secure/thegoodlifeshow/TGL_Brutocao_Hoss_Milone.mp3?dest-id=261836"
+        },
+        {
+          "title": "Ted Bravos",
+          "pubDate": "Thu, 07 Apr 2022 00:00:29 +0000",
+          "duration": "55:10",
+          "audioUrl": "https://traffic.libsyn.com/secure/thegoodlifeshow/TGL_Ted_Bravos_4-2-22.mp3?dest-id=261836"
+        },
+        {
+          "title": "Allison Jordon",
+          "pubDate": "Wed, 06 Apr 2022 22:55:31 +0000",
+          "duration": "23:18",
+          "audioUrl": "https://traffic.libsyn.com/secure/thegoodlifeshow/TGL_Allison_Jordon_Down_to_Earth_Month_4-2-2022_MP3.mp3?dest-id=261836"
+        },
+        {
+          "title": "Domaine Carneros, Remi Cohen, 2/26/22",
+          "pubDate": "Wed, 02 Mar 2022 00:44:06 +0000",
+          "duration": "26:46",
+          "audioUrl": "https://traffic.libsyn.com/secure/thegoodlifeshow/Remi_Cohen.mp3?dest-id=261836"
+        },
+        {
+          "title": "Eric Kenyon, Form Is Function",
+          "pubDate": "Mon, 21 Feb 2022 19:07:30 +0000",
+          "duration": "46:11",
+          "audioUrl": "https://traffic.libsyn.com/secure/thegoodlifeshow/TGL_Eric_Kenyon.mp3?dest-id=261836"
+        }
+      ]
+    },
+    {
       "name": "J&J Wine Tasting",
       "author": "Joy Joseph",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/30/c7/30/30c730ca-42a7-c5a0-961a-3079a4eea7a3/mza_10370664651498674108.jpg/600x600bb.jpg",
@@ -1381,6 +1422,12 @@
       ],
       "episodes": [
         {
+          "title": "265: Spesialslipp Bordeaux 2023",
+          "pubDate": "Wed, 25 Nov 2026 02:30:00 GMT",
+          "duration": "20:14",
+          "audioUrl": "https://sphinx.acast.com/p/acast/s/jeg-kan-ingenting-om-vin/e/6afd7ef1d2b094e3a8ef3755/media.mp3"
+        },
+        {
           "title": "264: Norges beste vinkart del 2 - Vinneren kåres!",
           "pubDate": "Wed, 18 Nov 2026 15:00:00 GMT",
           "duration": "25:43",
@@ -1403,12 +1450,6 @@
           "pubDate": "Wed, 04 Nov 2026 11:43:08 GMT",
           "duration": "28:44",
           "audioUrl": "https://sphinx.acast.com/p/acast/s/jeg-kan-ingenting-om-vin/e/6ae20c42092a0dff1955f9a2/media.mp3"
-        },
-        {
-          "title": "261: Blindsmaking med Merete ",
-          "pubDate": "Wed, 28 Oct 2026 14:55:11 GMT",
-          "duration": "25:08",
-          "audioUrl": "https://sphinx.acast.com/p/acast/s/jeg-kan-ingenting-om-vin/e/6ae1cb964288e950ed0bf78f/media.mp3"
         }
       ]
     },
@@ -1891,6 +1932,12 @@
       ],
       "episodes": [
         {
+          "title": "Happy Thanksgiving!",
+          "pubDate": "Wed, 25 Nov 2026 18:58:21 +0000",
+          "duration": "00:41:50",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/92cdbfc3-6ac7-400c-9ef6-d596a8794b89/8e42b36b-0efb-4b01-a38d-38b530e181ea/episodes/audio/group/90426ecf-fd43-4ac5-ab86-5968bde077bd/group-item/f12ca7d2-8f6e-48d0-b152-bb45bf46ada3/128_default_tc.mp3?aid=rss_feed&feed=jj8IfQOx"
+        },
+        {
           "title": "Fred Dame : Forging the American Sommelier",
           "pubDate": "Wed, 11 Nov 2026 15:25:54 +0000",
           "duration": "01:17:47",
@@ -1913,12 +1960,6 @@
           "pubDate": "Sun, 5 Jul 2026 16:19:07 +0000",
           "duration": "00:35:05",
           "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/92cdbfc3-6ac7-400c-9ef6-d596a8794b89/8e42b36b-0efb-4b01-a38d-38b530e181ea/episodes/audio/group/5cb2ea45-7ca2-4c2d-bb5e-019b5e7d3c18/group-item/c13a198d-9b4a-4621-8b3a-08f049edfae9/128_default_tc.mp3?aid=rss_feed&feed=jj8IfQOx"
-        },
-        {
-          "title": "Beyond The Bottle : Jonathan Ross",
-          "pubDate": "Fri, 26 Jun 2026 13:06:35 +0000",
-          "duration": "00:29:54",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/92cdbfc3-6ac7-400c-9ef6-d596a8794b89/8e42b36b-0efb-4b01-a38d-38b530e181ea/episodes/audio/group/0e700fcc-aa49-4cff-b19b-1eaeb4f124c9/group-item/2daeeec4-0926-4bfc-a803-7340ef22a390/128_default_tc.mp3?aid=rss_feed&feed=jj8IfQOx"
         }
       ]
     },
@@ -1966,47 +2007,6 @@
           "pubDate": "Sat, 25 Jan 2020 01:34:50 GMT",
           "duration": "00:11:29",
           "audioUrl": "https://anchor.fm/s/eabfec4/podcast/play/4847541/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-08%2Fe58714d9d6b32a7d345d7a509505e421.m4a"
-        }
-      ]
-    },
-    {
-      "name": "On The Wine Road Podcast",
-      "author": "Jeff Davis",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3d/ba/58/3dba5855-e15e-a2f8-188b-d0b386e52b67/mza_6465342374530312960.png/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Grape Varieties"
-      ],
-      "episodes": [
-        {
-          "title": "Jasmine Hirsch of the Incomparable Hirsch Vineyards",
-          "pubDate": "Sat, 16 Aug 2025 19:47:00 +0000",
-          "duration": "16:22",
-          "audioUrl": "https://traffic.libsyn.com/secure/onthewineroad/OTWR_Hirsch.mp3?dest-id=353058"
-        },
-        {
-          "title": "Korbel Champagne Cellars - Classic",
-          "pubDate": "Sun, 03 Aug 2025 18:42:00 +0000",
-          "duration": "24:31",
-          "audioUrl": "https://traffic.libsyn.com/secure/onthewineroad/OTWR_KorbelClassic.mp3?dest-id=353058"
-        },
-        {
-          "title": "Phillip Titus on His Napa Legacy and Crafting Acumen Wine",
-          "pubDate": "Fri, 04 Jul 2025 17:45:00 +0000",
-          "duration": "22:58",
-          "audioUrl": "https://traffic.libsyn.com/secure/onthewineroad/OTWR_Acumen.mp3?dest-id=353058"
-        },
-        {
-          "title": "Cowhorn Vineyard & Garden, Southern Oregon",
-          "pubDate": "Sun, 25 May 2025 14:45:00 +0000",
-          "duration": "27:07",
-          "audioUrl": "https://traffic.libsyn.com/secure/onthewineroad/OTWR_CowhornVG-Rev.mp3?dest-id=353058"
-        },
-        {
-          "title": "Jordan Vineyard and Winery - Classic",
-          "pubDate": "Tue, 29 Apr 2025 22:47:00 +0000",
-          "duration": "47:10",
-          "audioUrl": "https://traffic.libsyn.com/secure/onthewineroad/Jordan_Classic.mp3?dest-id=353058"
         }
       ]
     },
@@ -2147,6 +2147,23 @@
       "episodes": []
     },
     {
+      "name": "River Cruising, Regional Wines & Immersive Excursions with AmaWaterways",
+      "author": "Stacy Wren",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/a3/81/34a38128-b280-9fbc-7a36-2402aa9b2692/mza_7231107011875253896.png/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wines by Region"
+      ],
+      "episodes": [
+        {
+          "title": "River Cruising, Regional Wines & Immersive Excursions with AmaWaterways\n",
+          "pubDate": "Thu, 26 Nov 2026 01:42:22 GMT",
+          "duration": "00:40:42",
+          "audioUrl": "https://api.riverside.com/hosting-analytics/media/d5218f6b72be8fae9a11ca868cbc76687893a9e2f9ef5a441f2c200b75f4d189/eyJlcGlzb2RlSWQiOiJlOTI1ZWU5OC1lNWNlLTRmYjYtYmZjYS1hNzkxNDZhNDg4MmYiLCJwb2RjYXN0SWQiOiI0ZDU4ZjEwOC00ZDIyLTQ4MTUtODAyNS1hMDIzNDAwNjE4M2YiLCJhY2NvdW50SWQiOiI2YWZiOGRkYjE3MjlmZTY4YTRkYzNkZTUiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNzg3ZTlhOWM0ZDU4MjNlNjBkZjBhL3N0YWN5LXdyZW5zLXN0dWRpby0yMDI2LTExLTI2X18xLTE0LTE4Lm1wMyJ9.mp3"
+        }
+      ]
+    },
+    {
       "name": "Riverland Wine Industry Hub",
       "author": "Riverland Wine",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/3b/72/3e/3b723e78-1091-2080-3983-7b6bff8ce2d1/mza_2268486796418369956.jpg/600x600bb.jpg",
@@ -2267,6 +2284,12 @@
       ],
       "episodes": [
         {
+          "title": "Ask Shmanners: Holiday Edition",
+          "pubDate": "Fri, 27 Nov 2026 17:00:00 +0000",
+          "duration": "00:36:53",
+          "audioUrl": "https://pscrb.fm/rss/p/afp-9384.calisto.simplecastaudio.com/febf6ef8-64a9-4109-b5bd-bfb5a5777fdd/episodes/0ab4a083-12a6-4b47-a168-4fc8b44150a3/audio/128/default.mp3?aid=rss_feed&awCollectionId=febf6ef8-64a9-4109-b5bd-bfb5a5777fdd&awEpisodeId=0ab4a083-12a6-4b47-a168-4fc8b44150a3&feed=rRcaqFt4"
+        },
+        {
           "title": "Small Business Saturday",
           "pubDate": "Fri, 20 Nov 2026 17:00:00 +0000",
           "duration": "00:31:36",
@@ -2289,12 +2312,6 @@
           "pubDate": "Fri, 30 Oct 2026 16:00:00 +0000",
           "duration": "00:47:54",
           "audioUrl": "https://pscrb.fm/rss/p/afp-9384.calisto.simplecastaudio.com/febf6ef8-64a9-4109-b5bd-bfb5a5777fdd/episodes/eab86621-f10c-4795-bb2b-e14f378c4270/audio/128/default.mp3?aid=rss_feed&awCollectionId=febf6ef8-64a9-4109-b5bd-bfb5a5777fdd&awEpisodeId=eab86621-f10c-4795-bb2b-e14f378c4270&feed=rRcaqFt4"
-        },
-        {
-          "title": "Edgar Allan Poe Part 2",
-          "pubDate": "Fri, 23 Oct 2026 16:00:00 +0000",
-          "duration": "00:36:22",
-          "audioUrl": "https://pscrb.fm/rss/p/afp-9384.calisto.simplecastaudio.com/febf6ef8-64a9-4109-b5bd-bfb5a5777fdd/episodes/b17cd99b-2196-42a0-a4ec-6c0d0993847b/audio/128/default.mp3?aid=rss_feed&awCollectionId=febf6ef8-64a9-4109-b5bd-bfb5a5777fdd&awEpisodeId=b17cd99b-2196-42a0-a4ec-6c0d0993847b&feed=rRcaqFt4"
         }
       ]
     },
@@ -2307,6 +2324,12 @@
         "Business & Trade"
       ],
       "episodes": [
+        {
+          "title": "Ep 89: The Future is Here with Napa Farming Co’s Towle Merritt",
+          "pubDate": "Tue, 24 Nov 2026 08:00:00 -0500",
+          "duration": "40:48",
+          "audioUrl": "https://episodes.captivate.fm/episode/e7f1b340-e68b-4dd8-a4f8-8772666dbdf9.mp3"
+        },
         {
           "title": "Ep 88: Ted Hall on Restaurant Strategy for Wineries",
           "pubDate": "Tue, 10 Nov 2026 08:00:00 -0500",
@@ -2330,12 +2353,6 @@
           "pubDate": "Tue, 29 Sep 2026 08:00:00 -0400",
           "duration": "39:05",
           "audioUrl": "https://episodes.captivate.fm/episode/34ddc021-caea-4a76-93c2-966fc0e19119.mp3"
-        },
-        {
-          "title": "Sam Bilbro & Carol Discuss the Federal Reserve and the Market for Italian Varietals Revised",
-          "pubDate": "Thu, 17 Sep 2026 08:00:00 -0400",
-          "duration": "33:29",
-          "audioUrl": "https://episodes.captivate.fm/episode/47de04bf-7baa-4698-ab0f-a1873f35ff00.mp3"
         }
       ]
     },
@@ -2359,6 +2376,18 @@
       ],
       "episodes": [
         {
+          "title": "Simone Eberhard – Wein Prodigy",
+          "pubDate": "Thu, 26 Nov 2026 23:02:00 +0000",
+          "duration": "7645",
+          "audioUrl": "https://audio.podigee-cdn.net/2658781-m-cc3525358614581e29fa45b4d372fcac.mp3?source=feed"
+        },
+        {
+          "title": "Simone Eberhard – Exclusive Preview",
+          "pubDate": "Wed, 25 Nov 2026 23:02:00 +0000",
+          "duration": "600",
+          "audioUrl": "https://audio.podigee-cdn.net/2658712-m-73f397070f15a1a3128e0bd500668fa2.mp3?source=feed"
+        },
+        {
           "title": "Matthias Gräfe – Wein durchdacht",
           "pubDate": "Thu, 19 Nov 2026 23:02:00 +0000",
           "duration": "10398",
@@ -2375,18 +2404,6 @@
           "pubDate": "Thu, 12 Nov 2026 23:02:00 +0000",
           "duration": "9127",
           "audioUrl": "https://audio.podigee-cdn.net/2649061-m-740c2569457c41fb82d0db16fc12a3c2.mp3?source=feed"
-        },
-        {
-          "title": "Johanna Ullrich – Exclusive Preview",
-          "pubDate": "Wed, 11 Nov 2026 23:02:00 +0000",
-          "duration": "600",
-          "audioUrl": "https://audio.podigee-cdn.net/2648980-m-1814480af4b34d78af5b49d1e62f50f5.mp3?source=feed"
-        },
-        {
-          "title": "Daniel Hasert – Der Wein - Tiefstapler",
-          "pubDate": "Thu, 05 Nov 2026 23:02:00 +0000",
-          "duration": "9746",
-          "audioUrl": "https://audio.podigee-cdn.net/2643166-m-0ec48c6e49d0ae9824e47df743b63cec.mp3?source=feed"
         }
       ]
     },
@@ -2541,34 +2558,34 @@
       ],
       "episodes": [
         {
-          "title": "The Greatest Practical Joke of All Time",
-          "pubDate": "Fri, 20 Nov 2026 08:00:00 -0000",
-          "duration": "2249",
-          "audioUrl": "https://traffic.megaphone.fm/CTL9062210965.mp3"
+          "title": "The Greatest Inventor You've Never Heard Of, But You Probably Own at Minimum One of His Simple, Everyday Inventions",
+          "pubDate": "Fri, 27 Nov 2026 08:00:00 -0000",
+          "duration": "3296",
+          "audioUrl": "https://traffic.megaphone.fm/CTL9303842837.mp3"
         },
         {
-          "title": "The Absolutely Absurd Reason People Think MSG is Bad for You",
-          "pubDate": "Thu, 19 Nov 2026 08:00:00 -0000",
-          "duration": "2023",
-          "audioUrl": "https://traffic.megaphone.fm/CTL1548890037.mp3"
+          "title": "How Many Humans Have ACTUALLY Died in Space?",
+          "pubDate": "Thu, 26 Nov 2026 08:00:00 -0000",
+          "duration": "2700",
+          "audioUrl": "https://traffic.megaphone.fm/CTL4471144460.mp3"
         },
         {
-          "title": "How Do the Japanese Teach About WWII?",
-          "pubDate": "Wed, 18 Nov 2026 08:00:00 -0000",
-          "duration": "973",
-          "audioUrl": "https://traffic.megaphone.fm/CTL4271665027.mp3"
+          "title": "What is the Difference Between Bees, Wasps, and Hornets?",
+          "pubDate": "Wed, 25 Nov 2026 08:00:00 -0000",
+          "duration": "646",
+          "audioUrl": "https://traffic.megaphone.fm/CTL1660640496.mp3"
         },
         {
-          "title": "WTF Are the \"Seven Seas\", Actually?",
-          "pubDate": "Tue, 17 Nov 2026 08:00:00 -0000",
-          "duration": "1099",
-          "audioUrl": "https://traffic.megaphone.fm/CTL4356253655.mp3"
+          "title": "What’s Up With the NASA Logo?",
+          "pubDate": "Tue, 24 Nov 2026 08:00:00 -0000",
+          "duration": "1253",
+          "audioUrl": "https://traffic.megaphone.fm/CTL6992686423.mp3"
         },
         {
-          "title": "Why Did the Nazis Flee to Argentina?",
-          "pubDate": "Mon, 16 Nov 2026 08:00:00 -0000",
-          "duration": "8463",
-          "audioUrl": "https://traffic.megaphone.fm/CTL7437724443.mp3"
+          "title": "Did the German People Know What Hitler Was Doing During WWII?",
+          "pubDate": "Mon, 23 Nov 2026 08:00:00 -0000",
+          "duration": "9370",
+          "audioUrl": "https://traffic.megaphone.fm/CTL7379245872.mp3"
         }
       ]
     },
@@ -2682,6 +2699,16 @@
       ]
     },
     {
+      "name": "The Howie Carr Radio Network",
+      "author": "Howie Carr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/44/45/064445b3-f5c4-5166-ebca-a3019dabb4c7/mza_7409610305722073361.jpeg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wine & Food"
+      ],
+      "episodes": []
+    },
+    {
       "name": "The JancisRobinson.com Podcast",
       "author": "JancisRobinson.com",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/e4/20/ebe420c2-ec10-2af6-1057-30cefa9055a3/mza_15267031521422611044.jpeg/600x600bb.jpg",
@@ -2732,6 +2759,12 @@
       ],
       "episodes": [
         {
+          "title": "Livne Winery",
+          "pubDate": "Wed, 25 Nov 2026 23:00:00 -0500",
+          "duration": "4742",
+          "audioUrl": "https://www.buzzsprout.com/2210843/episodes/20162279-livne-winery.mp3"
+        },
+        {
           "title": "The Great Wine Illusion Part 3 - The Taste Of Reputation",
           "pubDate": "Wed, 18 Nov 2026 23:00:00 -0500",
           "duration": "4489",
@@ -2754,12 +2787,6 @@
           "pubDate": "Wed, 28 Oct 2026 23:00:00 -0400",
           "duration": "3334",
           "audioUrl": "https://www.buzzsprout.com/2210843/episodes/20020202-only-a-thousand-bottles.mp3"
-        },
-        {
-          "title": "Your Next Favorite Wine",
-          "pubDate": "Wed, 21 Oct 2026 23:00:00 -0400",
-          "duration": "2165",
-          "audioUrl": "https://www.buzzsprout.com/2210843/episodes/19996103-your-next-favorite-wine.mp3"
         }
       ]
     },
@@ -2946,6 +2973,18 @@
       ],
       "episodes": [
         {
+          "title": "The Wine CEO Episode #215: Best Gifts for Wine Lovers in 2026, Sommelier's Holiday Gift Guide",
+          "pubDate": "Fri, 27 Nov 2026 08:00:00 +0000",
+          "duration": "14:30",
+          "audioUrl": "https://traffic.libsyn.com/secure/thewineceo/TWC_Ep_2026_Holiday_Gift_Guide.mp4?dest-id=2471738"
+        },
+        {
+          "title": "The Wine CEO Episode #214: Why This Wine App Is Saying NO to AI: An interview with Swirl",
+          "pubDate": "Thu, 26 Nov 2026 04:28:00 +0000",
+          "duration": "29:53",
+          "audioUrl": "https://traffic.libsyn.com/secure/thewineceo/TWC_Ep_214_Swirl_Wine_App.mp4?dest-id=2471738"
+        },
+        {
           "title": "The Wine CEO Episode #213: Is Texas America's Next Great Wine Region? Podcast Interview with Ab Astris + Adega Vinho",
           "pubDate": "Wed, 07 Oct 2026 14:00:00 +0000",
           "duration": "38:45",
@@ -2962,18 +3001,6 @@
           "pubDate": "Wed, 16 Sep 2026 08:00:00 +0000",
           "duration": "32:40",
           "audioUrl": "https://traffic.libsyn.com/secure/thewineceo/TWC_Ep_211_Michael_Honig.mp4?dest-id=2471738"
-        },
-        {
-          "title": "The Wine CEO Episode #210: They Said This Napa Vineyard Was Impossible: Dr. Jan Krupp's Incredible Story",
-          "pubDate": "Wed, 09 Sep 2026 16:30:00 +0000",
-          "duration": "26:05",
-          "audioUrl": "https://traffic.libsyn.com/secure/thewineceo/TWC_Ep_210_Jan_Krupp_book_on_Napa_Stagecoach.mp4?dest-id=2471738"
-        },
-        {
-          "title": "The Wine CEO Episode #209: Can Christians Drink Wine? What the Bible Actually Says About Alcohol",
-          "pubDate": "Wed, 02 Sep 2026 07:00:00 +0000",
-          "duration": "39:13",
-          "audioUrl": "https://traffic.libsyn.com/secure/thewineceo/TWC_Ep_209_9.1.26_Wine_in_the_Bible_with_Randy_Frazee.mp4?dest-id=2471738"
         }
       ]
     },
@@ -3068,6 +3095,12 @@
       ],
       "episodes": [
         {
+          "title": "Special Episode! Meet the (Wine) Makers #26: Duncan Shouler and Steve Arora of PARAGRAPH Wine",
+          "pubDate": "Sun, 22 Nov 2026 02:00:00 -0800",
+          "duration": "2580",
+          "audioUrl": "https://www.buzzsprout.com/1880401/episodes/20158711-special-episode-meet-the-wine-makers-26-duncan-shouler-and-steve-arora-of-paragraph-wine.mp3"
+        },
+        {
           "title": "WTF is Mondeuse? Syrah's Alpine Cousin!",
           "pubDate": "Sun, 15 Nov 2026 02:00:00 -0800",
           "duration": "2814",
@@ -3090,12 +3123,6 @@
           "pubDate": "Sun, 25 Oct 2026 02:00:00 -0700",
           "duration": "3181",
           "audioUrl": "https://www.buzzsprout.com/1880401/episodes/20011632-juliet-great-packaging-but-how-s-the-wine.mp3"
-        },
-        {
-          "title": "WTF is Valdiguié? Don't Call It Napa Gamay!",
-          "pubDate": "Sun, 18 Oct 2026 02:00:00 -0700",
-          "duration": "2924",
-          "audioUrl": "https://www.buzzsprout.com/1880401/episodes/19976419-wtf-is-valdiguie-don-t-call-it-napa-gamay.mp3"
         }
       ]
     },
@@ -3293,6 +3320,12 @@
       ],
       "episodes": [
         {
+          "title": "Episode 329-Talking Turkey with Roxanne Langer",
+          "pubDate": "Sun, 22 Nov 2026 00:00:00 +0000",
+          "duration": "00:32:49",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2442688701-user-492543397-episode-329-talking-turkey.mp3"
+        },
+        {
           "title": "Episode 328-Wine In The Word With Randy Frazee",
           "pubDate": "Sun, 08 Nov 2026 00:00:00 +0000",
           "duration": "00:38:29",
@@ -3315,12 +3348,6 @@
           "pubDate": "Sun, 27 Sep 2026 00:00:00 +0000",
           "duration": "00:40:12",
           "audioUrl": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2408605842-user-492543397-episode-325-adapting-judging.mp3"
-        },
-        {
-          "title": "Episode 324-Inside the Mind of a Master Sommelier with Michael Meagher",
-          "pubDate": "Sun, 13 Sep 2026 00:00:00 +0000",
-          "duration": "00:39:59",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2399717286-user-492543397-episode-324-inside-the-mind-of.mp3"
         }
       ]
     },
@@ -3427,16 +3454,6 @@
       ]
     },
     {
-      "name": "UBC News World",
-      "author": "David Steward",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8b/18/b1/8b18b120-af6d-7154-dc25-d484aba1f27f/mza_11495229865621219026.png/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wine & Food"
-      ],
-      "episodes": []
-    },
-    {
       "name": "Uncorked: A Cult Wines Podcast",
       "author": "Cult Wines, Tom Gearing",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dc/ab/9b/dcab9b3d-5d56-640c-7bca-54bd21cd4f53/mza_17478219688890299887.jpg/600x600bb.jpg",
@@ -3455,6 +3472,12 @@
         "Business & Trade"
       ],
       "episodes": [
+        {
+          "title": "How a Horse-Loving Journalist Built an Emmy-Winning Travel TV Brand Without a Network",
+          "pubDate": "Tue, 24 Nov 2026 07:00:00 -0500",
+          "duration": "2023",
+          "audioUrl": "https://op3.dev/e/media.transistor.fm/097fd06f/247d6b16.mp3"
+        },
         {
           "title": "Tigers, Lions and Disaster Plans: Andy Goldberg on Building RestoreCore and SecureCore",
           "pubDate": "Tue, 10 Nov 2026 07:00:00 -0500",
@@ -3478,12 +3501,6 @@
           "pubDate": "Wed, 30 Sep 2026 20:51:52 -0400",
           "duration": "2520",
           "audioUrl": "https://op3.dev/e/media.transistor.fm/647d57e0/b9052e9b.mp3"
-        },
-        {
-          "title": "Flip Phone, Maxed-Out Credit Cards, and a Grandmother's Falls: The Medical Guardian Story",
-          "pubDate": "Tue, 01 Sep 2026 07:00:00 -0400",
-          "duration": "2577",
-          "audioUrl": "https://op3.dev/e/media.transistor.fm/ad9b11b8/a3aaab73.mp3"
         }
       ]
     },
@@ -3667,34 +3684,34 @@
       ],
       "episodes": [
         {
-          "title": "Viti Daily - 20/11/26 - Rachis Browning, Merlot Leaf Removal, Deficit Irrigation, and more!",
-          "pubDate": "Fri, 20 Nov 2026 04:37:00 +0900",
-          "duration": "376",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/vqupke7gi56ek93t/Viti_Daily_-_20_11_269jvua.mp3"
+          "title": "Viti Daily - 27/11/26 - Pesticide Ban’s, Millerandage, Salinity Stress, and more!",
+          "pubDate": "Fri, 27 Nov 2026 04:31:00 +0900",
+          "duration": "335",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/hqays5duijcnye4g/Viti_Daily_-_27_11_26b5dry.mp3"
         },
         {
-          "title": "Viti Daily - 19/11/26 - Foliar Iron Use, Purified Cellulose, Fermentation Temp, and more!",
-          "pubDate": "Thu, 19 Nov 2026 04:27:00 +0900",
-          "duration": "303",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/26ithkkrjr7rkr4i/Viti_Daily_-_19_11_26bd8vq.mp3"
-        },
-        {
-          "title": "Viti Daily - 18/11/26 - Divona New Grape Variety, France Vineyard Removal, Phosphorus Fertiliser, and more!",
-          "pubDate": "Wed, 18 Nov 2026 04:48:00 +0900",
+          "title": "Viti Daily - 26/11/26 - Trunk Disease, Regen Viticulture, Vineyard Soil Moisture, and more!",
+          "pubDate": "Thu, 26 Nov 2026 04:03:00 +0900",
           "duration": "329",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/bwx88ismat23mu5a/Viti_Daily_-_18_11_269kljc.mp3"
+          "audioUrl": "https://mcdn.podbean.com/mf/web/qbidgdiqdssu54g2/Viti_Daily_-_26_11_268mswz.mp3"
         },
         {
-          "title": "Viti Daily - 17/11/26 - Downy Mildew Risk, Rootstock Trials, Spray On Mulch, and more!",
-          "pubDate": "Tue, 17 Nov 2026 04:15:00 +0900",
-          "duration": "338",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/k7z2u8hh75wjnman/Viti_Daily_-_17_11_26a4so9.mp3"
+          "title": "Viti Daily - 25/11/26 - Extreme Heat, Subsurface Irrigation, Anti-Hail Nets, and more!",
+          "pubDate": "Wed, 25 Nov 2026 04:03:00 +0900",
+          "duration": "330",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/h2g5d3ag2htru4cp/Viti_Daily_-_25_11_26b36ko.mp3"
         },
         {
-          "title": "Viti Daily - 16/11/26 - Jimmy Watson Winner, Drought Stress Aroma’s, Bottle Closures, and more!",
-          "pubDate": "Mon, 16 Nov 2026 04:23:00 +0900",
-          "duration": "337",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/c55a9ybuaa25z48u/Viti_Daily_-_16_11_266jdnc.mp3"
+          "title": "Viti Daily - 24/11/26 - Drought Risk, Downy Mildew Forecasts, Root Formation, and more!",
+          "pubDate": "Tue, 24 Nov 2026 04:33:00 +0900",
+          "duration": "328",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/429sxxnvi65t2pz5/Viti_Daily_-_24_11_26br9u0.mp3"
+        },
+        {
+          "title": "Viti Daily - 23/11/26 - Canopy Heights, Vine Nutrient Ranges, Soil Diversity, and more!",
+          "pubDate": "Mon, 23 Nov 2026 04:28:00 +0900",
+          "duration": "329",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/fum5xzaakhrp2rwm/Viti_Daily_-_23_11_268sskl.mp3"
         }
       ]
     },
@@ -3783,6 +3800,29 @@
           "pubDate": "Mon, 06 Aug 2018 10:00:00 +0000",
           "duration": "27:12",
           "audioUrl": "https://traffic.libsyn.com/secure/whatweretasting/WWT_Sean_Sullivan.mp3?dest-id=737770"
+        }
+      ]
+    },
+    {
+      "name": "Who Wants to Be a Winemaker? The B-Side",
+      "author": "Helena Variara Lomazzi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/97/cc/b7/97ccb7be-3d9d-d296-7708-50829ab06224/mza_7713602474917319822.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Winemaking & Viticulture"
+      ],
+      "episodes": [
+        {
+          "title": "Presenting",
+          "pubDate": "Tue, 24 Nov 2026 13:00:02 +0000",
+          "duration": "246",
+          "audioUrl": "https://api.spreaker.com/download/episode/76404654/presenting.mp3"
+        },
+        {
+          "title": "Teaser: Who Wants to Be a Winemaker?",
+          "pubDate": "Tue, 27 Oct 2026 09:10:13 +0000",
+          "duration": "44",
+          "audioUrl": "https://api.spreaker.com/download/episode/75877437/official_trailer_def.mp3"
         }
       ]
     },
@@ -3916,26 +3956,7 @@
       "categories": [
         "Wine Collecting & Investment"
       ],
-      "episodes": [
-        {
-          "title": "Groove Fusion – Afro House x Amapiano Session Mix",
-          "pubDate": "Fri, 31 Oct 2025 23:30:48 +0000",
-          "duration": "00:54:45",
-          "audioUrl": "https://feeds.soundcloud.com/stream/2203666875-soundsbylennon-groove-fusion-afro-house-x-amapiano-session-mix.mp3"
-        },
-        {
-          "title": "Tune for Champions: A tribute to Frisco Warriors",
-          "pubDate": "Mon, 26 Aug 2024 00:00:00 +0000",
-          "duration": "00:43:44",
-          "audioUrl": "https://feeds.soundcloud.com/stream/1894895025-soundsbylennon-tune-for-champions-a-tribute-to-frisco-warriors.mp3"
-        },
-        {
-          "title": "Wine Chilla 09",
-          "pubDate": "Mon, 26 Aug 2024 00:00:00 +0000",
-          "duration": "00:39:12",
-          "audioUrl": "https://feeds.soundcloud.com/stream/1677684726-soundsbylennon-wine-chilla-09.mp3"
-        }
-      ]
+      "episodes": []
     },
     {
       "name": "Wine Country Business",
@@ -4139,38 +4160,7 @@
       "categories": [
         "Wine Collecting & Investment"
       ],
-      "episodes": [
-        {
-          "title": "Behind the Brand: Gloria Ferrer with VP Melanie Schafer",
-          "pubDate": "Tue, 14 Feb 2023 20:54:29 GMT",
-          "duration": "1585",
-          "audioUrl": "https://content.rss.com/episodes/126790/825907/wineinweb3/2023_02_14_18_47_55_f22d069f-fadf-47b2-87d0-d32b65df6895.mp3"
-        },
-        {
-          "title": "Behind the Brand: Azur Wines with owner Elan Fayard",
-          "pubDate": "Thu, 09 Feb 2023 20:18:52 GMT",
-          "duration": "1622",
-          "audioUrl": "https://content.rss.com/episodes/126790/819049/wineinweb3/2023_02_09_20_16_38_7f1c9e1d-800d-4fb2-8bb4-ea3e4055d60e.mp3"
-        },
-        {
-          "title": "Cuvée Collective- The Next Generation of Wine Culture ",
-          "pubDate": "Fri, 22 Jul 2022 11:00:20 GMT",
-          "duration": "2288",
-          "audioUrl": "https://content.rss.com/episodes/126790/558531/wineinweb3/20220720_060710_c574d60234367305913a4d384be10c15.mp3"
-        },
-        {
-          "title": "Wine in Decentraland with Marja Konttinen",
-          "pubDate": "Fri, 15 Jul 2022 11:00:20 GMT",
-          "duration": "2286",
-          "audioUrl": "https://content.rss.com/episodes/126790/552604/wineinweb3/20220714_060759_435a30fa6aa2ea4e84b072bfae05d670.mp3"
-        },
-        {
-          "title": "Power of Product in Web3 with Boris Spremo",
-          "pubDate": "Fri, 08 Jul 2022 11:00:18 GMT",
-          "duration": "1645",
-          "audioUrl": "https://content.rss.com/episodes/126790/544545/wineinweb3/20220706_050749_50bdc73397cce6a87a18ae1e782f5d8a.mp3"
-        }
-      ]
+      "episodes": []
     },
     {
       "name": "Wine Investment Podcast",
@@ -4239,6 +4229,16 @@
           "audioUrl": "https://www.buzzsprout.com/1887049/episodes/19718937-spain-sherry-part-two.mp3"
         }
       ]
+    },
+    {
+      "name": "Wine Talks with Paul K.",
+      "author": "Paul K from the Original Wine of the Month Club",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/90/b2/6c90b2be-8ea8-e571-c312-f41b7b6cd814/mza_13710216151165359462.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wine Collecting & Investment"
+      ],
+      "episodes": []
     },
     {
       "name": "Wine Tasting Crime Talking",
@@ -4387,12 +4387,12 @@
       ]
     },
     {
-      "name": "Wine Voices powered by Wine-Searcher",
-      "author": "Wine Voices",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/63/32/84633234-ff85-bf24-93f2-0f47d24efe6c/mza_3771757038653140423.jpg/600x600bb.jpg",
+      "name": "Wine with Dummies",
+      "author": "Wine With Dummies",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b7/0d/c0/b70dc0a9-aa4f-3d3c-38b2-af7f91229641/mza_5574132293307855745.jpg/600x600bb.jpg",
       "description": "",
       "categories": [
-        "Wine Collecting & Investment"
+        "Wine Education"
       ],
       "episodes": []
     },
@@ -4403,16 +4403,6 @@
       "description": "",
       "categories": [
         "Wine Collecting & Investment"
-      ],
-      "episodes": []
-    },
-    {
-      "name": "Wine, translated",
-      "author": "Helena Nicklin",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/fd/02/aa/fd02aa9d-63bb-855b-ae6e-44cda868ab4b/mza_16079723730029181131.jpeg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wine Education"
       ],
       "episodes": []
     },
@@ -4436,6 +4426,18 @@
       ],
       "episodes": [
         {
+          "title": "Episode 53 - Festive Season with Harriet of Harriet's Grape Escape",
+          "pubDate": "Sat, 28 Nov 2026 14:40:00 -0400",
+          "duration": "783",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/9kndrjh4xpq3vmxb/53_HARRIET_FINAL71j6t.mp3"
+        },
+        {
+          "title": "Episode 52 - Festive Season with Ash and Helen Shaw",
+          "pubDate": "Fri, 27 Nov 2026 22:35:47 -0400",
+          "duration": "722",
+          "audioUrl": "https://mcdn.podbean.com/mf/web/p2dkpcjq9hj8ypyu/Ash_and_Helen_FINALap95z.mp3"
+        },
+        {
           "title": "Episode 51 - Bonus - Tour the Canberra Wine District",
           "pubDate": "Wed, 03 Jun 2026 14:50:00 -0300",
           "duration": "831",
@@ -4452,18 +4454,6 @@
           "pubDate": "Sun, 24 Aug 2025 14:40:00 -0300",
           "duration": "1358",
           "audioUrl": "https://mcdn.podbean.com/mf/web/yiirr3qp5sw4mtp4/49_Family_Gap_Year_in_France_FINALV2ax56p.mp3"
-        },
-        {
-          "title": "Episode 48 - Visiting The Loire Valley with The Loire Wine Lady",
-          "pubDate": "Sun, 17 Aug 2025 14:44:00 -0300",
-          "duration": "1440",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/zfjvt6wcgftfhsvi/e48_Loire_Valley_Final6xgo3.mp3"
-        },
-        {
-          "title": "Episode 47 - Visiting Languedoc-Roussillon with Neil & Amanda of OurFrenchHoliday",
-          "pubDate": "Sun, 10 Aug 2025 14:52:00 -0300",
-          "duration": "1168",
-          "audioUrl": "https://mcdn.podbean.com/mf/web/bc6p7ufgt8qcqp74/E47_Languedoc-Rousillon_with_Neil_and_Amanda_V36nyfd.mp3"
         }
       ]
     },
